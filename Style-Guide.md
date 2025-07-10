@@ -12,7 +12,7 @@
 ## Namespaces ##
 
 - Use plural nouns for namespaces.
-```csharp
-❌ namespace Warp.WebApp.Services.User;
-✔️ namespace Warp.WebApp.Services.Users;
-```
+    ```csharp
+    ❌ namespace Warp.WebApp.Services.User;
+    ✔️ namespace Warp.WebApp.Services.Users;
+    ```
